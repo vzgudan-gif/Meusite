@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070d1b">
+
+  <meta
+    name="description"
+    content="LINKEL — Sua loja de eletrônicos em Maracaçumé-MA."
+  >
+
+  <title>LINKEL | Sua loja de eletrônicos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- INTRO -->
+  <div class="intro-screen" id="intro-screen">
+
+    <img
+      src="https://i.ibb.co/rf31D4fg/341492-fotor-20261214142220.png"
+      alt="LINKEL"
+    >
+
+    <div class="intro-title">LINKEL</div>
+
+    <p>SUA LOJA DE ELETRÔNICOS</p>
+
+  </div>
+
+
+  <!-- CABEÇALHO -->
+  <header class="site-header">
+
+    <a href="#inicio" class="brand" aria-label="LINKEL - início">
+
+      <img
+        src="https://i.ibb.co/rf31D4fg/341492-fotor-20261214142220.png"
+        alt="LINKEL"
+      >
+
+    </a>
+
+    <button
+      class="menu-toggle"
+      id="menu-toggle"
+      type="button"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+      aria-controls="main-nav"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav">
+
+      <a href="#inicio">Início</a>
+
+      <a href="#destaques">Destaques</a>
+
+      <a href="#sobre">Sobre nós</a>
+
+      <a href="#localizacao">Localização</a>
+
+      <a
+        href="https://wa.me/5598970292288"
+        class="nav-contact"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Contato
+      </a>
+
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- APRESENTAÇÃO COM VÍDEO CONTROLADO PELO SCROLL -->
+    <section class="scroll-showcase" id="inicio">
+
+      <video
+        class="showcase-video"
+        id="showcase-video"
+        src="assets/videos/341577.mp4"
+        muted
+        playsinline
+        webkit-playsinline
+        preload="auto"
+      ></video>
+
+      <div class="showcase-shade"></div>
+
+
+      <!-- TEXTOS SINCRONIZADOS -->
+      <div class="showcase-copy" aria-live="polite">
+
+        <span class="showcase-kicker">
+          LINKEL EXPERIENCE
+        </span>
+
+        <h1 class="showcase-title" id="showcase-title">
+          Seu próximo upgrade começa aqui.
+        </h1>
+
+        <span class="showcase-copy-line"></span>
+
+      </div>
+
+
+      <!-- INDICADOR DE PROGRESSO -->
+      <div class="showcase-rail" aria-hidden="true">
+
+        <span class="showcase-rail-track"></span>
+
+        <span
+          class="showcase-rail-progress"
+          id="showcase-rail-progress"
+        ></span>
+
+        <span
+          class="showcase-rail-dot"
+          id="showcase-rail-dot"
+        ></span>
+
+      </div>
+
+
+      <!-- CONTADOR -->
+      <div class="showcase-counter" aria-hidden="true">
+
+        <span id="showcase-current">01</span>
+
+        <span class="counter-divider"></span>
+
+        <span>04</span>
+
+      </div>
+
+
+      <!-- DICA DE SCROLL -->
+      <div class="scroll-hint" id="scroll-hint">
+
+        <span class="scroll-hint-icon">↓</span>
+
+        <span>ROLE PARA EXPLORAR</span>
+
+      </div>
+
+    </section>
+
+
+    <!-- DESTAQUES EM FORMATO DE STORIES -->
+    <section class="highlights-section" id="destaques">
+
+      <div class="highlights-heading">
+
+        <span class="section-kicker">
+          NOVIDADES E INSPIRAÇÕES
+        </span>
+
+        <h2>
+          Destaques <span>LINKEL</span>
+        </h2>
+
+        <p>
+          Toque em um destaque e descubra mais.
+        </p>
+
+      </div>
+
+
+      <div
+        class="highlights-track"
+        aria-label="Destaques da LINKEL"
+      >
+
+        <button
+          class="highlight-item"
+          type="button"
+          data-highlight="starlink"
+        >
+
+          <span class="highlight-cover">
+
+            <img
+              src="assets/destaques/starlink/capa.jpg"
+              alt=""
+              onerror="this.style.display='none'"
+            >
+
+            <span>⌁</span>
+
+          </span>
+
+          <span class="highlight-name">
+            Starlink
+          </span>
+
+        </button>
+
+
+        <button
+          class="highlight-item"
+          type="button"
+          data-highlight="clientes"
+        >
+
+          <span class="highlight-cover">
+
+            <img
+              src="assets/destaques/clientes/capa.jpg"
+              alt=""
+              onerror="this.style.display='none'"
+            >
+
+            <span>★</span>
+
+          </span>
+
+          <span class="highlight-name">
+            Clientes
+          </span>
+
+        </button>
+
+
+        <button
+          class="highlight-item"
+          type="button"
+          data-highlight="assistencia"
+        >
+
+          <span class="highlight-cover">
+
+            <img
+              src="assets/destaques/assistencia/capa.jpg"
+              alt=""
+              onerror="this.style.display='none'"
+            >
+
+            <span>⚙</span>
+
+          </span>
+
+          <span class="highlight-name">
+            Assistência
+          </span>
+
+        </button>
+
+
+        <button
+          class="highlight-item"
+          type="button"
+          data-highlight="som-jbl"
+        >
+
+          <span class="highlight-cover">
+
+            <img
+              src="assets/destaques/som-jbl/capa.jpg"
+              alt=""
+              onerror="this.style.display='none'"
+            >
+
+            <span>♫</span>
+
+          </span>
+
+          <span class="highlight-name">
+            JBL
+          </span>
+
+        </button>
+
+
+        <button
+          class="highlight-item"
+          type="button"
+          data-highlight="personalizados"
+        >
+
+          <span class="highlight-cover">
+
+            <img
+              src="assets/destaques/personalizados/capa.jpg"
+              alt=""
+              onerror="this.style.display='none'"
+            >
+
+            <span>✳</span>
+
+          </span>
+
+          <span class="highlight-name">
+            Personalização
+          </span>
+
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- VISUALIZADOR DE STORIES -->
+    <div
+      class="story-viewer"
+      id="story-viewer"
+      aria-hidden="true"
+    >
+
+      <div class="story-panel">
+
+        <div
+          class="story-progress"
+          id="story-progress"
+        ></div>
+
+
+        <div class="story-topbar">
+
+          <strong id="story-title">
+            LINKEL
+          </strong>
+
+          <button
+            class="story-close"
+            id="story-close"
+            type="button"
+            aria-label="Fechar destaque"
+          >
+            ×
+          </button>
+
+        </div>
+
+
+        <div class="story-stage">
+
+          <img
+            class="story-photo"
+            id="story-photo"
+            alt=""
+          >
+
+          <div
+            class="story-empty"
+            id="story-empty"
+          >
+
+            <span>LINKEL</span>
+
+            <p>
+              As fotos deste destaque aparecerão aqui.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- SOBRE NÓS -->
+    <section
+      class="about-section"
+      id="sobre"
+    >
+
+      <div class="about-content">
+
+        <span class="section-kicker">
+          SOBRE A LINKEL
+        </span>
+
+
+        <h2>
+          Conectando você ao que há de
+          <span>melhor.</span>
+        </h2>
+
+
+        <p>
+          Somos apaixonados por tecnologia e acreditamos
+          que os melhores produtos devem estar ao alcance
+          de todos.
+
+          Na LINKEL, você encontra novidades, qualidade
+          e atendimento próximo de você.
+        </p>
+
+
+        <a
+          class="primary-button"
+          href="https://wa.me/5598970292288"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Conheça nossa loja
+          <span>↗</span>
+        </a>
+
+      </div>
+
+
+      <div
+        class="about-decoration"
+        aria-hidden="true"
+      >
+
+        <div class="about-orbit orbit-one"></div>
+
+        <div class="about-orbit orbit-two"></div>
+
+        <div class="about-orbit orbit-three"></div>
+
+        <span>LINKEL</span>
+
+      </div>
+
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section class="location-section" id="localizacao">
+
+      <div class="location-info">
+
+        <span class="section-kicker">
+          ONDE ESTAMOS
+        </span>
+
+        <h2>
+          Venha nos <span>visitar.</span>
+        </h2>
+
+
+        <div class="location-block">
+
+          <span class="location-label">
+            ENDEREÇO
+          </span>
+
+          <address>
+            Av. Deyse de Souza, 231<br>
+            Centro, Maracaçumé - MA<br>
+            CEP 65289-000
+          </address>
+
+        </div>
+
+
+        <div class="location-block">
+
+          <span class="location-label">
+            HORÁRIO DE FUNCIONAMENTO
+          </span>
+
+          <span class="open-status" id="open-status"></span>
+
+          <ul class="hours-list" id="hours-list">
+
+            <li data-days="1,2,3,4,5,6">
+              <span>Segunda a sábado</span>
+              <span>8h às 18h</span>
+            </li>
+
+            <li data-days="0">
+              <span>Domingo</span>
+              <span>8h às 12h</span>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div class="location-actions">
+
+          <a
+            class="primary-button"
+            href="https://www.google.com/maps/search/?api=1&query=Av.%20Deyse%20de%20Souza%2C%20231%20-%20Centro%2C%20Maraca%C3%A7um%C3%A9%20-%20MA%2C%2065289-000"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Como chegar
+            <span>↗</span>
+          </a>
+
+          <a
+            class="secondary-button"
+            href="https://www.instagram.com/loja_linkel/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+            <span>@loja_linkel</span>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div class="location-map">
+
+        <iframe
+          title="Localização da LINKEL no Google Maps"
+          src="https://www.google.com/maps?q=Av.%20Deyse%20de%20Souza%2C%20231%20-%20Centro%2C%20Maraca%C3%A7um%C3%A9%20-%20MA%2C%2065289-000&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+
+    <a
+      href="#inicio"
+      class="footer-brand"
+      aria-label="Voltar ao início"
+    >
+
+      <img
+        src="https://i.ibb.co/rf31D4fg/341492-fotor-20261214142220.png"
+        alt="LINKEL"
+      >
+
+    </a>
+
+
+    <p>
+      SUA LOJA DE ELETRÔNICOS
+    </p>
+
+
+    <a
+      class="footer-social"
+      href="https://www.instagram.com/loja_linkel/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      @loja_linkel
+    </a>
+
+
+    <span>
+      © <span id="current-year"></span>
+      LINKEL. Todos os direitos reservados.
+    </span>
+
+  </footer>
+
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/5598970292288"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Fale com a LINKEL pelo WhatsApp"
+  >
+
+    <span>✆</span>
+
+  </a>
+
+
+  <!-- SCRIPT PRINCIPAL -->
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
